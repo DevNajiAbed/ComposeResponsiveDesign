@@ -164,81 +164,18 @@ private fun SmartWatchImage(
     )
 }
 
+// Mobile Portrait
 @Preview(showSystemUi = true)
-@Composable
-private fun PreviewSmartWatchScreenInPortrait() {
-    ResponsiveDesignTheme {
-        Scaffold(
-            modifier = Modifier
-                .fillMaxSize(),
-            contentWindowInsets = WindowInsets.safeDrawing
-        ) { innerPadding ->
-            SmartWatchScreen(
-                modifier = Modifier
-                    .fillMaxSize()
-                    .padding(innerPadding)
-            )
-        }
-    }
-}
-
+// Mobile Landscape
 @Preview(showSystemUi = true, device = "spec:parent=pixel_5,orientation=landscape")
-@Composable
-private fun PreviewSmartWatchScreenInLandscape() {
-    ResponsiveDesignTheme {
-        Scaffold(
-            modifier = Modifier
-                .fillMaxSize(),
-            contentWindowInsets = WindowInsets.safeDrawing
-        ) { innerPadding ->
-            SmartWatchScreen(
-                modifier = Modifier
-                    .fillMaxSize()
-                    .padding(innerPadding)
-            )
-        }
-    }
-}
-
+// Tablet Portrait
 @Preview(showSystemUi = true, device = "spec:parent=pixel_tablet,orientation=portrait")
-@Composable
-private fun PreviewSmartWatchScreenInTabletPortrait() {
-    ResponsiveDesignTheme {
-        Scaffold(
-            modifier = Modifier
-                .fillMaxSize(),
-            contentWindowInsets = WindowInsets.safeDrawing
-        ) { innerPadding ->
-            SmartWatchScreen(
-                modifier = Modifier
-                    .fillMaxSize()
-                    .padding(innerPadding)
-            )
-        }
-    }
-}
-
+// Tablet Landscape
 @Preview(showSystemUi = true, device = "id:pixel_tablet")
-@Composable
-private fun PreviewSmartWatchScreenInTabletLandscape() {
-    ResponsiveDesignTheme {
-        Scaffold(
-            modifier = Modifier
-                .fillMaxSize(),
-            contentWindowInsets = WindowInsets.safeDrawing
-        ) { innerPadding ->
-            SmartWatchScreen(
-                modifier = Modifier
-                    .fillMaxSize()
-                    .padding(innerPadding)
-            )
-        }
-    }
-}
-
+// Desktop
 @Preview(showSystemUi = true, device = "id:desktop_large")
 @Composable
-private fun PreviewSmartWatchScreenInLargeDesktop() {
+private fun PreviewSmartWatchScreen() {
     ResponsiveDesignTheme {
         Scaffold(
             modifier = Modifier
